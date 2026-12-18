@@ -628,7 +628,9 @@ class VoiceAgentHandler(BaseHTTPRequestHandler):
         )
         self._send_json(200, result)
 
-handler = VoiceAgentHandler
+class handler(VoiceAgentHandler):
+    pass
+
 
 class VoiceAgentServer(ThreadingHTTPServer):
     daemon_threads = True
